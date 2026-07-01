@@ -1,0 +1,733 @@
+canonical_identifier: bkk:krp/KR6g0016/v1
+canonical_location: https://kanripo.org/bkk/KR6g0016/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 涅槃經會疏
+  identifiers:
+    alt_id:
+    - X36n0659
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X36/X36n0659.xml
+    old_id: X36n0659
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6g0016_000.yaml, hash: 'sha256:014476d90192a90c6f05c33734873a9b1c5014b87d5792cb02ccd3f465d9ca6f'}
+  - {seq: 1, filename: KR6g0016_001.yaml, hash: 'sha256:43560c216dad4464ff127a0458a30faf0aa73287e211af0c1aedefbe7b7e72d5'}
+  - {seq: 2, filename: KR6g0016_002.yaml, hash: 'sha256:3af38d12648af4d99220363012350f67898abcdba5e65135353e9f5c03138122'}
+  - {seq: 3, filename: KR6g0016_003.yaml, hash: 'sha256:e3717c6bc83bc74eedec09070da589e20b812169bdf226f6fd6cb9b9c7e5ddfe'}
+  - {seq: 4, filename: KR6g0016_004.yaml, hash: 'sha256:3fe66459059f327d4dc9f699e7270662ed1da4081005bd56c70e5603a1d4efbe'}
+  - {seq: 5, filename: KR6g0016_005.yaml, hash: 'sha256:abd4e22196f286cccdd28afc3a280db56b7ad1b44adb9970fcaa40324127932c'}
+  - {seq: 6, filename: KR6g0016_006.yaml, hash: 'sha256:60af2b9cbcde46bbe22313016f9eb758a6482e3c3201016370ca615e0a6f2b33'}
+  - {seq: 7, filename: KR6g0016_007.yaml, hash: 'sha256:3b3c3a55980518077bd623fa218369ae03a4d2364f9e76f6361955f898b5d38a'}
+  - {seq: 8, filename: KR6g0016_008.yaml, hash: 'sha256:e51c0ac5a4ffbf3789c382150b3aeb11d62658eb47b5e6fedc649fdbba2edf2b'}
+  - {seq: 9, filename: KR6g0016_009.yaml, hash: 'sha256:50e6a79760e6291f806a1bbf7eace878a5630518ae0d19b0a7b89765ac17a4c6'}
+  - {seq: 10, filename: KR6g0016_010.yaml, hash: 'sha256:f7a1b6eeba14398fef47e9074a00435f395dee8e97c58caf0a9abd54ecac5b31'}
+  - {seq: 11, filename: KR6g0016_011.yaml, hash: 'sha256:43d80d4c5f9d8121021e27248c4da66b338ce844a1a8fa1cf85f0759e66a3022'}
+  - {seq: 12, filename: KR6g0016_012.yaml, hash: 'sha256:61bafada0da6ee148426af83f7ac97891def913d760bf0cfdfe25983f052477c'}
+  - {seq: 13, filename: KR6g0016_013.yaml, hash: 'sha256:eec0f63d57c4e48472799891ee185fe61f44536ea18b88001576f8e4b9f6509f'}
+  - {seq: 14, filename: KR6g0016_014.yaml, hash: 'sha256:a38684eb6c920db367c86605cebe074bf581cee2a360264b914a78bcb8ee4f5a'}
+  - {seq: 15, filename: KR6g0016_015.yaml, hash: 'sha256:2a5578140a2592649f1cd518cc38c18a45c0683e2ac907ab05444d43f12a6686'}
+  - {seq: 16, filename: KR6g0016_016.yaml, hash: 'sha256:adc6381cc8e5b0454431435b9684c8f456fe9594c8a4e4574a825c17cfdc1e75'}
+  - {seq: 17, filename: KR6g0016_017.yaml, hash: 'sha256:3877cdea6d926906c0da872949ca948b24c0a774915b3fc3f7abe1867530c47e'}
+  - {seq: 18, filename: KR6g0016_018.yaml, hash: 'sha256:5aedc1b9bc52100f7e3ec25d5df14648e498aaba1e861bcd0eac9e638af1210e'}
+  - {seq: 19, filename: KR6g0016_019.yaml, hash: 'sha256:0295e8e2de235f49410b6108a436219cb47e9562be8bdd23864bb2c6c6b250b6'}
+  - {seq: 20, filename: KR6g0016_020.yaml, hash: 'sha256:3d242581d2d1474f95510ba6aae71845dda3370234679e186fa5376580958844'}
+  - {seq: 21, filename: KR6g0016_021.yaml, hash: 'sha256:b8d3de7db3f0af1d55f8b7eb918332793401e623634fbb8648ad35b10bf64524'}
+  - {seq: 22, filename: KR6g0016_022.yaml, hash: 'sha256:0a8ae63c4e8d8424a3c0bffeaeef91a5fb2e8c07f1d85c8f4529a24c8f2d2b04'}
+  - {seq: 23, filename: KR6g0016_023.yaml, hash: 'sha256:c4e202cae2204b875b8fc06b594588bc554c966cb8fd4b7d04125ccaa20dc7c4'}
+  - {seq: 24, filename: KR6g0016_024.yaml, hash: 'sha256:d4888bb66ee9d92e394e8bfc0a0a7e4de7741999050e2a9358f1d4131fa4ead3'}
+  - {seq: 25, filename: KR6g0016_025.yaml, hash: 'sha256:2270abcf298590f52848e9c9b24199f8f4317f99411fd6297f4e8160182fb919'}
+  - {seq: 26, filename: KR6g0016_026.yaml, hash: 'sha256:ce3e56becc38864b903348734d7daced494d6d65239614e69300d1b4946b21be'}
+  - {seq: 27, filename: KR6g0016_027.yaml, hash: 'sha256:6c94ac1397c45ff46baabe22806b41985835ce650db8f698052e8d8a961b82bc'}
+  - {seq: 28, filename: KR6g0016_028.yaml, hash: 'sha256:7ecc16f17eb03de88f55ae0862a8f81cb5df5797d9525ed17e8ccd170928ba49'}
+  - {seq: 29, filename: KR6g0016_029.yaml, hash: 'sha256:555c0b41b724b96a7da8771740b4bef8678e4faa23fa3662e707d6145cd63ea8'}
+  - {seq: 30, filename: KR6g0016_030.yaml, hash: 'sha256:a5dc17c647a85503fc29119af904028d2a7d03c954eba22cb4a49a6b2b637341'}
+  - {seq: 31, filename: KR6g0016_031.yaml, hash: 'sha256:2af1f8ec4df00126908902c98979fb6466db40771eca319ea8c5e840c63c4ca9'}
+  - {seq: 32, filename: KR6g0016_032.yaml, hash: 'sha256:e75a4919956d81dc8ce49dc27004dad4c97ad443f5415acfcdc2457100db5b7b'}
+  - {seq: 33, filename: KR6g0016_033.yaml, hash: 'sha256:526b45c672c6e11134d11aaf6c5f3ddb342e7812e57d02d9114a43075c5b5b78'}
+  - {seq: 34, filename: KR6g0016_034.yaml, hash: 'sha256:e2af926a8499d0ef6850027b1ad2b0ef5e841e6af2e822fbd80a4c11014d15db'}
+  - {seq: 35, filename: KR6g0016_035.yaml, hash: 'sha256:0ae5c42e85d8e66f40d1570b2e5e502778e43436224f51fd8ab796a92c4d19f2'}
+  - {seq: 36, filename: KR6g0016_036.yaml, hash: 'sha256:e7615d8f103aa85380cb32af5241102c7f50cae1786eefcf4101b773863978b8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6g0016_000.markers.yaml, hash: 'sha256:7b8289b61a53e442c1da606596cc18179f25b659778132a87de876ad88e4f66a'}
+  - {seq: 1, role: markers, filename: assets/KR6g0016_001.markers.yaml, hash: 'sha256:7dc7bfb702638b9913e47f04fbd0baac5455b93f959c389b95f944eeb7408cea'}
+  - {seq: 2, role: markers, filename: assets/KR6g0016_002.markers.yaml, hash: 'sha256:cba95d975be987df596f068543b4522719383e6299902c348d0ba25b14cf16e0'}
+  - {seq: 3, role: markers, filename: assets/KR6g0016_003.markers.yaml, hash: 'sha256:f8524c7430a51ab6688b96e24157a44f8e346c5ff8b7a3775a5112297ec7a334'}
+  - {seq: 4, role: markers, filename: assets/KR6g0016_004.markers.yaml, hash: 'sha256:197a2f57263b373278d83c185adf1e5ec8092e654900826ef955d9cf6501639d'}
+  - {seq: 5, role: markers, filename: assets/KR6g0016_005.markers.yaml, hash: 'sha256:979a929d0072ba89a588ec2334f7e97bc95726c1694ce038aee61e06479c30ca'}
+  - {seq: 6, role: markers, filename: assets/KR6g0016_006.markers.yaml, hash: 'sha256:e6003875b41767c3f48281c4180f8537f084504b593ba0870a9697b1e4185ab0'}
+  - {seq: 7, role: markers, filename: assets/KR6g0016_007.markers.yaml, hash: 'sha256:7228f0a79fa8de38fd708a5cf9ec59c420d61948786620b4415c6d29af4d7037'}
+  - {seq: 8, role: markers, filename: assets/KR6g0016_008.markers.yaml, hash: 'sha256:3a60a5213a58a14ec5e5e720fb14125d5817974f763f3306bc24b7300caa5b4a'}
+  - {seq: 9, role: markers, filename: assets/KR6g0016_009.markers.yaml, hash: 'sha256:b142f96bc09cbb1d2081a2d93dafbfda7d19d33cae99602bee327d6b4ddb4860'}
+  - {seq: 10, role: markers, filename: assets/KR6g0016_010.markers.yaml, hash: 'sha256:dbc31f8ce5b66059c6f3e67580cf7955ea8f1eb1856ae3299e33e1e49255a42c'}
+  - {seq: 11, role: markers, filename: assets/KR6g0016_011.markers.yaml, hash: 'sha256:cd271b34f29b0716ddcb39ab8ce9acaaddeedfc6e57967824f415884e7687a84'}
+  - {seq: 12, role: markers, filename: assets/KR6g0016_012.markers.yaml, hash: 'sha256:cb8470f0d319b679d97e919dd324d6bfbc52c7e16b68393a37a99c2de62e181e'}
+  - {seq: 13, role: markers, filename: assets/KR6g0016_013.markers.yaml, hash: 'sha256:3d7562089b5d07b8727fc72c967d6cbc2bccf84fd48b549cf9d7d15d7d77ebcf'}
+  - {seq: 14, role: markers, filename: assets/KR6g0016_014.markers.yaml, hash: 'sha256:3d37e52d8e333abdcaed8138313130a8d914d1db832163ad6a15fdd70c8ef4df'}
+  - {seq: 15, role: markers, filename: assets/KR6g0016_015.markers.yaml, hash: 'sha256:00dd7d3f5f76f038cbf2257f6d48390aab6bf57c8002d7300a59d1b4e497f262'}
+  - {seq: 16, role: markers, filename: assets/KR6g0016_016.markers.yaml, hash: 'sha256:766d365989f61bb1578caa8f77798ad1db8af133fbbab8dcdb11f1783f8834b7'}
+  - {seq: 17, role: markers, filename: assets/KR6g0016_017.markers.yaml, hash: 'sha256:c1b464b6b958e1f029a31b7de6fb7339d904604224414f96730bdf66a048e727'}
+  - {seq: 18, role: markers, filename: assets/KR6g0016_018.markers.yaml, hash: 'sha256:326052e4c26831465ee3c8b02e710d3c582c1649627bb6b6f3cdff9c0276e097'}
+  - {seq: 19, role: markers, filename: assets/KR6g0016_019.markers.yaml, hash: 'sha256:21c20ae5a9b898e5626fd181f017006157fdd035db934b358ea571f8f0c99bd8'}
+  - {seq: 20, role: markers, filename: assets/KR6g0016_020.markers.yaml, hash: 'sha256:3cef206bd362cb2742d23f86ca2ae42dd5cb305301f9102d523e85531188ce39'}
+  - {seq: 21, role: markers, filename: assets/KR6g0016_021.markers.yaml, hash: 'sha256:b68d88e48c4b2a50673e2254cb70487fa66074bd88634d5bff9a58b62b89491f'}
+  - {seq: 22, role: markers, filename: assets/KR6g0016_022.markers.yaml, hash: 'sha256:8646cbcc0e9b5a3a449fcc669eaf1499cd2b6cd5ae4b6c112cc953c6b9cc78d7'}
+  - {seq: 23, role: markers, filename: assets/KR6g0016_023.markers.yaml, hash: 'sha256:5830d0c5dacc3589ccbd980f945610d551cd1475035bb5297fc42440bc555eec'}
+  - {seq: 24, role: markers, filename: assets/KR6g0016_024.markers.yaml, hash: 'sha256:c284b0e046f5fb3ee14c75da8e2f347819ec7c84a861d7225755a0e68e57ae68'}
+  - {seq: 25, role: markers, filename: assets/KR6g0016_025.markers.yaml, hash: 'sha256:cfa4520b9c02eddddf05b6fa90832c8370e6ab8f14643ae95bb0d6d3b0b59867'}
+  - {seq: 26, role: markers, filename: assets/KR6g0016_026.markers.yaml, hash: 'sha256:41ea246cc917345ec17566a7cce976b0598f93ee7b019b55311981bb0bef1460'}
+  - {seq: 27, role: markers, filename: assets/KR6g0016_027.markers.yaml, hash: 'sha256:23eb9a0a22dc49670b6ca032df383a066fb33667b50644e0e312678e86824912'}
+  - {seq: 28, role: markers, filename: assets/KR6g0016_028.markers.yaml, hash: 'sha256:780e7c81add32356ff77635b683445d9fb2b3fde3b8e5ffb71482562ba785efe'}
+  - {seq: 29, role: markers, filename: assets/KR6g0016_029.markers.yaml, hash: 'sha256:7648cac1a841fafe38645fdd83476dfa2dc728440fbb8086eac6904790a7f8dc'}
+  - {seq: 30, role: markers, filename: assets/KR6g0016_030.markers.yaml, hash: 'sha256:36e699fb2de9270cb77cfa748984c60669b4b8ac3a98ccba27990ef8f895e930'}
+  - {seq: 31, role: markers, filename: assets/KR6g0016_031.markers.yaml, hash: 'sha256:cab5f7778362992b66e7b77f98c8af0b242d0dda7d962b5a20d3a62eeabf458d'}
+  - {seq: 32, role: markers, filename: assets/KR6g0016_032.markers.yaml, hash: 'sha256:2c058b2f4a42b05e9a0cf8b7bb8e4948aa59efd6325b73f6da9791f951168745'}
+  - {seq: 33, role: markers, filename: assets/KR6g0016_033.markers.yaml, hash: 'sha256:d6efeaa837d05d0f8a9434315f60bdf6a2ee6c9e71bae0f7e46bb39a6d3454b0'}
+  - {seq: 34, role: markers, filename: assets/KR6g0016_034.markers.yaml, hash: 'sha256:0c49a54504a851aeff5dff06c37cd69ac9f2c0162494dc049ca6a7824f29abcc'}
+  - {seq: 35, role: markers, filename: assets/KR6g0016_035.markers.yaml, hash: 'sha256:63dac8820ed27870f7a280005c7cfce662679a67a55d6996d0ee0c9737e05d54'}
+  - {seq: 36, role: markers, filename: assets/KR6g0016_036.markers.yaml, hash: 'sha256:8656ffe5bca3055d7cf01fd824f9b441dcbcbad64463018f564c81cc6c8b9921'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6g0016_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 659-A 新刻涅槃會疏序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6g0016_X_000-mulu-2
+    span:
+    - front
+    - 422
+    - 422
+  label: 新刻夾科大涅槃經會疏凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0016_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 24144
+  label: 南本大般涅槃經會疏卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0016_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0016_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 41640
+  label: 南本大般涅槃經會疏卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0016_X_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 純陀品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0016_X_002-mulu-2
+    span:
+    - body
+    - 22248
+    - 22248
+  label: 哀歎品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0016_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 25448
+  label: 南本大般涅槃經會疏卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0016_X_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 長壽品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0016_X_003-mulu-2
+    span:
+    - body
+    - 16207
+    - 16207
+  label: 金剛身品第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0016_X_003-mulu-3
+    span:
+    - body
+    - 23655
+    - 23655
+  label: 名字功德品第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6g0016_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 13677
+  label: 南本大般涅槃經會疏卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6g0016_X_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 四相品第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6g0016_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 13399
+  label: 南本大般涅槃經會疏卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6g0016_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 17114
+  label: 南本大般涅槃經會疏卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6g0016_X_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 四依品第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6g0016_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 9609
+  label: 南本大般涅槃經會疏卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6g0016_X_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 邪正品第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6g0016_X_007-mulu-2
+    span:
+    - body
+    - 6606
+    - 6606
+  label: 四諦品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6g0016_X_007-mulu-3
+    span:
+    - body
+    - 8416
+    - 8416
+  label: 四倒品第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6g0016_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 26147
+  label: 南本大般涅槃經會疏卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6g0016_X_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 如來性品第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6g0016_X_008-mulu-2
+    span:
+    - body
+    - 17967
+    - 17967
+  label: 文字品第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6g0016_X_008-mulu-3
+    span:
+    - body
+    - 21679
+    - 21679
+  label: 鳥喻品第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6g0016_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 19758
+  label: 南本大般涅槃經會疏卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6g0016_X_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 月喻品第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6g0016_X_009-mulu-2
+    span:
+    - body
+    - 3573
+    - 3573
+  label: 菩薩品第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6g0016_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 16001
+  label: 南本大般涅槃經會疏卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6g0016_X_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 一切大眾所問品第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6g0016_X_010-mulu-2
+    span:
+    - body
+    - 8814
+    - 8814
+  label: 現病品第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6g0016_X_011-juan-start
+    span:
+    - body
+    - 0
+    - 19962
+  label: 南本大般涅槃經會疏卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6g0016_X_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 聖行品第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6g0016_X_012-juan-start
+    span:
+    - body
+    - 0
+    - 15290
+  label: 南本大般涅槃經會疏卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6g0016_X_013-juan-start
+    span:
+    - body
+    - 0
+    - 13623
+  label: 南本大般涅槃經會疏卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6g0016_X_014-juan-start
+    span:
+    - body
+    - 0
+    - 16246
+  label: 南本大般涅槃經會疏卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6g0016_X_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 梵行品第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6g0016_X_015-juan-start
+    span:
+    - body
+    - 0
+    - 15260
+  label: 南本大般涅槃經會疏卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6g0016_X_016-juan-start
+    span:
+    - body
+    - 0
+    - 16904
+  label: 南本大般涅槃經會疏卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6g0016_X_017-juan-start
+    span:
+    - body
+    - 0
+    - 10511
+  label: 南本大般涅槃經會疏卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6g0016_X_018-juan-start
+    span:
+    - body
+    - 0
+    - 13895
+  label: 南本大般涅槃經會疏卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6g0016_X_018-mulu-1
+    span:
+    - body
+    - 11318
+    - 11318
+  label: 嬰兒行品第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6g0016_X_019-juan-start
+    span:
+    - body
+    - 0
+    - 18055
+  label: 南本大般涅槃經會疏卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6g0016_X_019-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 高貴德王菩薩品第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6g0016_X_020-juan-start
+    span:
+    - body
+    - 0
+    - 11721
+  label: 南本大般涅槃經會疏卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6g0016_X_021-juan-start
+    span:
+    - body
+    - 0
+    - 9508
+  label: 南本大般涅槃經會疏卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6g0016_X_022-juan-start
+    span:
+    - body
+    - 0
+    - 13872
+  label: 南本大般涅槃經會疏卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6g0016_X_023-juan-start
+    span:
+    - body
+    - 0
+    - 15262
+  label: 南本大般涅槃經會疏卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6g0016_X_024-juan-start
+    span:
+    - body
+    - 0
+    - 10699
+  label: 南本大般涅槃經會疏卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6g0016_X_025-juan-start
+    span:
+    - body
+    - 0
+    - 19638
+  label: 南本大般涅槃經會疏卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6g0016_X_025-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 師子吼菩薩品第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6g0016_X_026-juan-start
+    span:
+    - body
+    - 0
+    - 17424
+  label: 南本大般涅槃經會疏卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6g0016_X_027-juan-start
+    span:
+    - body
+    - 0
+    - 11812
+  label: 南本大般涅槃經會疏卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6g0016_X_028-juan-start
+    span:
+    - body
+    - 0
+    - 12956
+  label: 南本大般涅槃經會疏卷第二十八
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6g0016_X_029-juan-start
+    span:
+    - body
+    - 0
+    - 13402
+  label: 南本大般涅槃經會疏卷第二十九
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6g0016_X_030-juan-start
+    span:
+    - body
+    - 0
+    - 12989
+  label: 南本大般涅槃經會疏卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6g0016_X_031-juan-start
+    span:
+    - body
+    - 0
+    - 21266
+  label: 南本大般涅槃經會疏卷第三十一
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6g0016_X_031-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 迦葉菩薩品第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6g0016_X_032-juan-start
+    span:
+    - body
+    - 0
+    - 17628
+  label: 南本大般涅槃經會疏卷第三十二
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6g0016_X_033-juan-start
+    span:
+    - body
+    - 0
+    - 20640
+  label: 南本大般涅槃經會疏卷第三十三
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6g0016_X_034-juan-start
+    span:
+    - body
+    - 0
+    - 16023
+  label: 南本大般涅槃經會疏卷第三十四
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6g0016_X_035-juan-start
+    span:
+    - body
+    - 0
+    - 17231
+  label: 南本大般涅槃經會疏卷第三十五
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6g0016_X_035-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 憍陳如品第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6g0016_X_036-juan-start
+    span:
+    - body
+    - 0
+    - 17957
+  label: 南本大般涅槃經會疏卷第三十六
+  type: juan
+  level: 1
+hash: sha256:4d8a2e4fa51514518e1a1872f01fca472e2743c5f492d51932293b122570b3e3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
