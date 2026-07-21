@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6g0016_000-X.yaml, hash: 'sha256:e9edd1b1b40c668f784cab461404322c8374aecc7fab7bdccc49bda5ef45df45'}
+  - {seq: 0, filename: KR6g0016_000-X.yaml, hash: 'sha256:b6008c1e7a108085fe1794b931171100c5db141949ac7f64cc9debefd4f56e3c'}
   - {seq: 1, filename: KR6g0016_001-X.yaml, hash: 'sha256:7fff874fa2fe9a3af9988003bd10f94f9b0f7a3fb2dec3a132e489664f46f9d7'}
   - {seq: 2, filename: KR6g0016_002-X.yaml, hash: 'sha256:dcd32c1e1d7692ade2b4bb094a1d60f38a4cd4d5adbf65ad2d10565435304726'}
   - {seq: 3, filename: KR6g0016_003-X.yaml, hash: 'sha256:a4a95f49925e6437cb3bba775d45006bb7a03f2c304c2808b96b5832712ca79c'}
@@ -57,7 +57,7 @@ assets:
   - {seq: 35, filename: KR6g0016_035-X.yaml, hash: 'sha256:6b93ee3e1e85057bebb5dba94218f62707b0a9fd8b52b7e4360cf6f910f41a2e'}
   - {seq: 36, filename: KR6g0016_036-X.yaml, hash: 'sha256:a22af3f64cce6cec0480e775e0f45c2ad176875a72267d464e3180d04e373a8e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6g0016_000-X.markers.yaml, hash: 'sha256:f6830291715c1a7d6e8e2797ec94a88b208f3e7936ca9e7c925d2de1fe2479bc'}
+  - {seq: 0, role: markers, filename: assets/KR6g0016_000-X.markers.yaml, hash: 'sha256:c14ce76e050ceabc7d12ccbcb6134ee8f70ae40a12f33df9fb79985582b8ff92'}
   - {seq: 1, role: markers, filename: assets/KR6g0016_001-X.markers.yaml, hash: 'sha256:1eef37e0d28be9751c2a4544fc0d08b2bd0ae4f85c73275b15e50a641dfc1e7c'}
   - {seq: 2, role: markers, filename: assets/KR6g0016_002-X.markers.yaml, hash: 'sha256:4d21ac2c68af2661d5fdb2ff098e17444405c62409252493775a33b10bc6b5fa'}
   - {seq: 3, role: markers, filename: assets/KR6g0016_003-X.markers.yaml, hash: 'sha256:8c5bbce96151c91afd1cc20a88d18dd4cccc6cb2e6034393e3441f274672494e'}
@@ -99,7 +99,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6g0016_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 659-A 新刻涅槃會疏序
@@ -109,7 +109,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6g0016_X_000-mulu-2
     span:
-    - front
+    - body
     - 422
     - 422
   label: 新刻夾科大涅槃經會疏凡例
@@ -725,4 +725,4 @@ table_of_contents:
   label: 南本大般涅槃經會疏卷第三十六
   type: juan
   level: 1
-hash: sha256:7a6d0345ff621c84cdbbf6e854dbc0010d2ba2d0c45070d34c7fb5228ba04e7f
+hash: sha256:4ebc14173141d23613171127401d276a24314fbd627664235315ca1da4b6c569
